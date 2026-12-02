@@ -1,6 +1,6 @@
 const stores = [
   {
-    name: "IMAGER-37 台北旗艦店測試A",
+    name: "IMAGER-37 台北旗艦店",
     address: "台北市中山區松江路68號1樓",
     phone: "02-25810037",
     hours: "週一至週二、週四至週日 10:30~19:30（週三公休）",
