@@ -200,9 +200,10 @@ function renderStores(list){
 
     const rows=[];
     if(hasValue(store.phone)) rows.push(`<div>📞 <a href="${telHref(store.phone)}">${store.phone}</a></div>`);
-    if(hasValue(store.hours)){
-      /* 只在「時間段結尾（數字或括號）」後的「、」斷行；「週一至週二、週四至週日」這種同段內的「、」不拆 */
-      const hoursHtml=store.hours.split(/(?<=[\d)）])、/).map(s=>`<div>${s.trim()}</div>`).join("");
+    /* hours 可寫成字串（一行）或陣列（陣列每個項目一行）；程式不會自動換行 */
+    const hoursLines=(Array.isArray(store.hours)?store.hours:[store.hours]).filter(hasValue);
+    if(hoursLines.length){
+      const hoursHtml=hoursLines.map(s=>`<div>${s.trim()}</div>`).join("");
       rows.push(`<div class="store-hours"><span class="store-hours-icon">🕒</span><div>${hoursHtml}</div></div>`);
     }
     if(hasValue(store.note))  rows.push(`<div>ℹ️ ${store.note}</div>`);
