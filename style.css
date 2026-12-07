@@ -493,6 +493,11 @@ select{
   column-gap:12px;
 }
 
+/* 直排：一欄由上往下（排列方式由 filters-config.js 的 filterLayout 設定） */
+#seriesFilters.layout-vertical{
+  grid-template-columns:1fr;
+}
+
 .filter-check input[type="checkbox"]{
   width:16px;
   height:16px;

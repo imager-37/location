@@ -39,6 +39,10 @@ function renderSeriesFilters(){
   const box=document.getElementById("seriesFilters");
   if(!box) return;
 
+  /* 排列方式由 filters-config.js 的 filterLayout 決定；填錯或沒填就用並排 */
+  const layout=(typeof filterLayout!=="undefined" && filterLayout==="vertical")?"vertical":"horizontal";
+  box.classList.add("layout-"+layout);
+
   SERIES.forEach(s=>{
     const label=document.createElement("label");
     label.className="filter-check";
