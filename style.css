@@ -265,6 +265,16 @@ select{
   line-height:1.5;
 }
 
+.store-hours{
+  display:flex;
+  align-items:flex-start;
+  gap:4px;
+}
+
+.store-hours-icon{
+  flex:none;
+}
+
 .store-more a{
   color:#555;
   text-decoration:none;
