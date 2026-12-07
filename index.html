@@ -8,6 +8,7 @@
 
     <link rel="stylesheet" href="style.css" />
     <script src="stores.js"></script>
+    <script src="filters-config.js"></script>
     <script src="app.js"></script>
     <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCtT0P9dtZ-fawPx9GZ11sEKSNZ47NsbIA"></script>
 </head>
@@ -65,22 +66,8 @@
             </select>
 
 
-            <label class="filter-check">
-                <input
-                type="checkbox"
-                id="electricBedFilter"
-                >
-                電動床陳列櫃點
-            </label>
-
-
-            <label class="filter-check">
-                <input
-                type="checkbox"
-                id="pressureBedFilter"
-                >
-                防褥瘡床墊陳列櫃點
-            </label>
+            <!-- 系列勾選框由 filters-config.js 自動產生 -->
+            <div id="seriesFilters"></div>
 
             </div>
 

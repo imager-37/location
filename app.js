@@ -8,18 +8,52 @@ let activeStoreName=null;
 
 let filters={
   keyword:"",
-  region:"",
-  electricBed:false,
-  pressureBed:false
+  region:""
 };
 
 /* 篩選標籤的顯示文字；勾選類條件只顯示名稱，不顯示 true/false */
 const FILTER_LABELS={
   keyword:v=>`關鍵字：${v}`,
-  region:v=>`地區：${v}`,
-  electricBed:()=>"電動床陳列",
-  pressureBed:()=>"防褥瘡床墊陳列"
+  region:v=>`地區：${v}`
 };
+
+/* 系列篩選：由 filters-config.js 的 seriesFilters 產生，key 為 series_0、series_1… */
+const SERIES=[];
+
+function loadSeriesConfig(){
+  const raw=(typeof seriesFilters!=="undefined" && Array.isArray(seriesFilters))?seriesFilters:[];
+
+  raw.forEach(item=>{
+    if(!item || !hasValue(item.label) || !hasValue(item.keyword)){
+      console.warn("filters-config.js：略過不完整的設定（需要 label 與 keyword）",item);
+      return;
+    }
+    const key="series_"+SERIES.length;
+    SERIES.push({key,label:item.label.trim(),keyword:item.keyword.trim().toLowerCase()});
+    filters[key]=false;
+    FILTER_LABELS[key]=()=>item.label.trim();
+  });
+}
+
+function renderSeriesFilters(){
+  const box=document.getElementById("seriesFilters");
+  if(!box) return;
+
+  SERIES.forEach(s=>{
+    const label=document.createElement("label");
+    label.className="filter-check";
+
+    const input=document.createElement("input");
+    input.type="checkbox";
+    input.id=s.key+"Filter";
+    input.dataset.seriesKey=s.key;
+    input.addEventListener("change",onFilters);
+
+    label.appendChild(input);
+    label.appendChild(document.createTextNode(s.label));
+    box.appendChild(label);
+  });
+}
 
 /* ================= HELPERS ================= */
 
@@ -52,11 +86,8 @@ function bootstrap(){
     regionEl.addEventListener("change",onRegion);
   }
 
-  const eb=document.getElementById("electricBedFilter");
-  const pb=document.getElementById("pressureBedFilter");
-
-  if(eb) eb.addEventListener("change",onFilters);
-  if(pb) pb.addEventListener("change",onFilters);
+  loadSeriesConfig();
+  renderSeriesFilters();
 
   if(filterBtn){
     filterBtn.addEventListener("click",()=>{
@@ -227,8 +258,9 @@ function applyFilters(){
   currentList=stores.filter(store=>{
     if(filters.keyword && !(store.name.includes(filters.keyword)||store.address.includes(filters.keyword))) return false;
     if(filters.region && !store.address.includes(filters.region)) return false;
-    if(filters.electricBed && !(store.note||"").includes("電動床")) return false;
-    if(filters.pressureBed && !(store.note||"").includes("防褥瘡")) return false;
+    const note=(store.note||"").toLowerCase();
+    /* 勾選多個系列時需同時符合（AND） */
+    if(SERIES.some(s=>filters[s.key] && !note.includes(s.keyword))) return false;
     return true;
   });
 
@@ -289,13 +321,8 @@ function onRegion(e){
 }
 
 function onFilters(e){
-  if(e.target.id==="electricBedFilter"){
-    filters.electricBed=e.target.checked;
-  }
-
-  if(e.target.id==="pressureBedFilter"){
-    filters.pressureBed=e.target.checked;
-  }
+  const key=e.target.dataset.seriesKey;
+  if(key) filters[key]=e.target.checked;
 
   applyFilters();
 }
