@@ -23,5 +23,5 @@ const seriesFilters = [
   { label: "電動床陳列櫃點",     keyword: "電動床" },
   { label: "防褥瘡床墊陳列櫃點", keyword: "防褥瘡" },
   { label: "INCOON沙發",         keyword: "INCOON" },
-  { label: "Omotenashi HOTEL",   keyword: "Omotenashi" }
+  { label: "Omotenashi HOTEL系列",   keyword: "Omotenashi" }
 ];
