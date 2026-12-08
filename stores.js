@@ -257,7 +257,7 @@ const stores = [
       "週五及周六 11:00~22:30",
       "例假日前一天 11:00~22:30"
     ],
-    note: "Omotenashi HOTEL系列 陳列櫃點"
+    note: "Omotenashi HOTEL系列 陳列櫃點",
     lat: 22.6693,
     lng: 120.3026
   },
