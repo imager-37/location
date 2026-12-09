@@ -8,6 +8,7 @@ const stores = [
       "（週三公休）"
     ],
     note: "Omotenashi HOTEL系列 / 電動床 / 防褥瘡床墊陳列櫃點",
+    navQuery: "",
     lat: 25.0507,
     lng: 121.5324
   },
@@ -21,6 +22,7 @@ const stores = [
       "例假日前一天 11:00~22:00"
     ],
     note: "電動床陳列櫃點",
+    navQuery: "",
     lat: 25.0418,
     lng: 121.5439
   },
@@ -34,6 +36,7 @@ const stores = [
       "例假日前一天 11:00~22:00"
     ],
     note: "Omotenashi HOTEL系列 / 電動床陳列櫃點",
+    navQuery: "",
     lat: 25.1070,
     lng: 121.5303
   },
@@ -47,6 +50,7 @@ const stores = [
       "例假日前一天 11:00~22:00"
     ],
     note: "Omotenashi HOTEL系列 陳列櫃點",
+    navQuery: "",
     lat: 25.0387,
     lng: 121.5646
   },
@@ -60,6 +64,7 @@ const stores = [
       "例假日前一天 11:00~22:00"
     ],
     note: "電動床 / INCOON沙發陳列櫃點",
+    navQuery: "",
     lat: 25.04227285173061,
     lng: 121.55835658369364
   },
@@ -73,6 +78,7 @@ const stores = [
       "例假日前一天 11:00~22:00"
     ],
     note: "Omotenashi HOTEL系列 陳列櫃點",
+    navQuery: "",
     lat: 25.0467,
     lng: 121.5169
   },
@@ -87,6 +93,7 @@ const stores = [
       "例假日前一天 11:00~22:00"
     ],
     note: "Omotenashi HOTEL系列 陳列櫃點",
+    navQuery: "",
     lat: 24.9822,
     lng: 121.5410
   },
@@ -96,6 +103,7 @@ const stores = [
     phone: "02-89647664",
     hours: "週一至週日 11:00~22:00",
     note: "Omotenashi HOTEL系列 / 電動床陳列櫃點",
+    navQuery: "",
     lat: 25.0138,
     lng: 121.4620
   },
@@ -109,6 +117,7 @@ const stores = [
       "例假日前一天 11:00~22:00"
     ],
     note: "Omotenashi HOTEL系列 / 電動床陳列櫃點",
+    navQuery: "",
     lat: 25.0606,
     lng: 121.4476
   },
@@ -122,6 +131,7 @@ const stores = [
       "例假日前一天 11:00~22:00"
     ],
     note: "",
+    navQuery: "",
     lat: 24.9936,
     lng: 121.3010
   },
@@ -135,6 +145,7 @@ const stores = [
       "例假日前一天 11:00~22:00"
     ],
     note: "Omotenashi HOTEL系列 / 電動床陳列櫃點",
+    navQuery: "",
     lat: 24.9576,
     lng: 121.2250
   },
@@ -162,6 +173,7 @@ const stores = [
       "例假日前一天 11:00-22:00"
     ],
     note: "Omotenashi HOTEL系列 / 電動床陳列櫃點",
+    navQuery: "",
     lat: 24.8279,
     lng: 121.0187
   },
@@ -175,6 +187,7 @@ const stores = [
       "例假日前一天 10:30~22:00"
     ],
     note: "Omotenashi HOTEL系列 / 電動床陳列櫃點",
+    navQuery: "",
     lat: 24.1590,
     lng: 120.6443
   },
@@ -188,6 +201,7 @@ const stores = [
       "例假日前一天 11:00~22:00"
     ],
     note: "Omotenashi HOTEL系列 / 電動床陳列櫃點",
+    navQuery: "",
     lat: 24.1521,
     lng: 120.6851
   },
@@ -201,6 +215,7 @@ const stores = [
       "例假日前一天 10:30~22:00"
     ],
     note: "電動床陳列櫃點",
+    navQuery: "",
     lat: 24.1580,
     lng: 120.6485
   },
@@ -210,6 +225,7 @@ const stores = [
     phone: "04-24211637",
     hours: "週一至週日 11:00~22:00",
     note: "",
+    navQuery: "",
     lat: 24.1846,
     lng: 120.6840
   },
@@ -219,6 +235,7 @@ const stores = [
     phone: "05-2272898",
     hours: "週一至週日 11:00~22:00",
     note: "Omotenashi HOTEL系列 陳列櫃點",
+    navQuery: "",
     lat: 23.4801,
     lng: 120.4490
   },
@@ -228,6 +245,7 @@ const stores = [
     phone: "06-3031979",
     hours: "週一至週日 11:00~22:00",
     note: "Omotenashi HOTEL系列 / 電動床陳列櫃點",
+    navQuery: "",
     lat: 22.9928,
     lng: 120.1970
   },
@@ -237,6 +255,7 @@ const stores = [
     phone: "06-2375637",
     hours: "週一至週日 11:00~22:00",
     note: "Omotenashi HOTEL系列 / 電動床陳列櫃點",
+    navQuery: "",
     lat: 22.9919,
     lng: 120.2337
   },
@@ -246,6 +265,7 @@ const stores = [
     phone: "07-3469937",
     hours: "週一至週日 11:00~22:00",
     note: "Omotenashi HOTEL系列 陳列櫃點",
+    navQuery: "",
     lat: 22.6875,
     lng: 120.3095
   },
@@ -259,6 +279,7 @@ const stores = [
       "例假日前一天 11:00~22:30"
     ],
     note: "Omotenashi HOTEL系列 陳列櫃點",
+    navQuery: "",
     lat: 22.6693,
     lng: 120.3026
   },
@@ -272,6 +293,7 @@ const stores = [
       "例假日前一天 11:00～22:00"
     ],
     note: "Omotenashi HOTEL系列 陳列櫃點",
+    navQuery: "",
     lat: 22.6136,
     lng: 120.3003
   },
@@ -286,6 +308,7 @@ const stores = [
       "週日 10:30~22:00"
     ],
     note: "Omotenashi HOTEL系列 / 電動床陳列櫃點",
+    navQuery: "",
     lat: 22.5955,
     lng: 120.3070
   },
@@ -298,6 +321,7 @@ const stores = [
       "週六及週日10:30~22:00"
     ],
     note: "Omotenashi HOTEL系列 / 電動床陳列櫃點",
+    navQuery: "",
     lat: 22.6645,
     lng: 120.3020
   }
