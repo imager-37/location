@@ -218,7 +218,7 @@ function renderStores(list){
 
         <div class="store-nav-wrap">
           <a class="store-nav" target="_blank" rel="noopener noreferrer"
-          href="https://www.google.com/maps/dir/?api=1&destination=${store.lat},${store.lng}">
+          href="https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(store.navQuery||`${store.name} ${store.address}`)}">
           🚗 如何前往
           </a>
         </div>

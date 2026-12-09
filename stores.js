@@ -148,6 +148,7 @@ const stores = [
       "例假日前一天 11:00~22:00"
     ],
     note: "Omotenashi HOTEL系列 / 電動床陳列櫃點",
+    navQuery: "遠東SOGO 新竹巨城店 新竹市東區中央路239號",
     lat: 24.8094,
     lng: 120.9740
   },
